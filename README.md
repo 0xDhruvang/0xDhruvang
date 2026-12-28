@@ -1,18 +1,13 @@
-# 💫 About Me:
-🔭 I’m currently working on Blockchain <br>👯 I’m looking to collaborate on Web3 Projects<br>🤝 I’m looking for help with Smart Contracts<br>🌱 I’m currently learning Web3 Development<br>💬 Ask me about Web3<br>⚡ Fun fact : I have great sense of humour
+# Dhruvang Choudhari
 
+I’m Dhruvang, or **0xDhruvang** online. I research crypto at AMINA Bank in Mumbai. I got my first Bitcoin at twelve and lost the recovery phrase. The longer version is a [Mumbai local train ride](https://www.dhruvang.me/).
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/dhruvang_c3) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/dhruvang-choudhari-1732b0252/) [![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?logo=Twitter&logoColor=white)](https://twitter.com/0xDhruvang) 
+## A question I keep coming back to
 
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Solidity](https://img.shields.io/badge/Solidity-%23363636.svg?style=for-the-badge&logo=solidity&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=0xDhruvang&theme=great-gatsby&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=0xDhruvang&theme=great-gatsby&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=0xDhruvang&theme=great-gatsby&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+If a bank issues a bond on Ethereum and someone tries to send it to an ineligible buyer, where should the transfer stop? I talked about that at [Devcon 8](https://www.youtube.com/watch?v=oyt-L2thK3o) and co-wrote a [paper on programmable compliance](https://members.cryptovalley.swiss/news/2269659).
 
----
-[![](https://visitcount.itsvg.in/api?id=0xDhruvang&icon=0&color=7)](https://visitcount.itsvg.in)
+- [My AMINA Bank articles](https://www.dhruvang.me/research) · [RSS](https://www.dhruvang.me/research/feed.xml)
+- [Resilient Aid](https://github.com/0xDhruvang/Resilient-Aid) · A hackathon project for payments when banks are out of reach
+- [RaiseRocket](https://github.com/0xDhruvang/RaiseRocket) · Crowdfunding with smart contracts
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+[About me](https://www.dhruvang.me/about) · [LinkedIn](https://www.linkedin.com/in/dhruvang-choudhari/) · [X](https://x.com/0xDhruvang) · [Devfolio](https://devfolio.co/@Dhruvang) · [Instagram](https://instagram.com/dhruvang_c3)
