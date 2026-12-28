@@ -2,9 +2,9 @@
 
 I was twelve when a client in Sweden asked if he could pay me in Bitcoin. I had to Google it. I got paid, lost the recovery phrase and spent the next ten years reading about crypto.
 
-I’m now a crypto research analyst at AMINA Bank in Mumbai. I’ll happily spend a day figuring out how [Ethereum handles more data](https://aminagroup.com/research/ethereum-fusaka-upgrade-scaling-infrastructure-through-data-efficiency/) or [what Bitcoin miners do when their block reward gets cut in half](https://www.alixpartners.com/insights/102m1on/2025-bitcoin-miners-landscape/).
+I’m now a crypto research analyst at AMINA Bank in Mumbai. I’ve written about how [Ethereum handles more data](https://aminagroup.com/research/ethereum-fusaka-upgrade-scaling-infrastructure-through-data-efficiency/) and [what Bitcoin miners do when their block reward gets cut in half](https://www.alixpartners.com/insights/102m1on/2025-bitcoin-miners-landscape/).
 
-Most of my code these days is Python for tracking liquidity and following funds across wallets. My college Solidity projects are here too.
+In college I wrote smart contracts between classes. A few projects are still here.
 
 - [RaiseRocket](https://github.com/0xDhruvang/RaiseRocket) sets up a separate contract for each crowdfunding campaign.
 - [Resilient Aid](https://github.com/0xDhruvang/Resilient-Aid) sends donations straight to the campaign owner. It was our hackathon prototype for getting aid into war zones.
